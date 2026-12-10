@@ -28,8 +28,8 @@ SLOT_NAMES = [
 ]
 
 SLOT_ALIASES = {
-    "Arrow": ["arrow", "normal", "default", "pointer", "select"],
-    "Help": ["help", "question"],
+    "Arrow": ["arrow", "normal", "default", "pointer", "select", "normalSelect"],
+    "Help": ["help", "question", "helpSelect"],
     "AppStarting": ["appstarting", "working", "background", "progress", "work"],
     "Wait": ["wait", "busy", "hourglass"],
     "Crosshair": ["crosshair", "cross", "precision"],
