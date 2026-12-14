@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --noconsole --name cursormanager curinstaller.py
