@@ -9,6 +9,8 @@ import winreg
 from tkinter import filedialog, messagebox, simpledialog, ttk
 from tkinterdnd2 import TkinterDnD, DND_FILES
 
+# TODO: Fix weird issue where pixels on .ani files do not display properly. Preview is inaccurate to what you see on the applied cursor.
+
 try:
     from PIL import Image, ImageTk
 except ImportError:
@@ -30,25 +32,27 @@ SYSTEM_CURSOR_ROOT = os.path.join(
 SLOT_NAMES = [
     "Arrow", "Help", "AppStarting", "Wait", "Crosshair",
     "IBeam", "NWPen", "No", "SizeNS", "SizeWE",
-    "SizeNWSE", "SizeNESW", "SizeAll", "UpArrow", "Hand"
+    "SizeNWSE", "SizeNESW", "SizeAll", "UpArrow", "Hand", "Person", "Location"
 ]
 
 SLOT_ALIASES = {
     "Arrow": ["arrow", "normal", "default", "pointer", "select"],
     "Help": ["help", "question"],
-    "AppStarting": ["appstarting", "working", "background", "progress"],
+    "AppStarting": ["appstarting", "working", "background", "progress", "appstrt"],
     "Wait": ["wait", "busy", "hourglass"],
-    "Crosshair": ["crosshair", "cross", "precision"],
+    "Crosshair": ["crosshair", "cross", "precision", "prec"],
     "IBeam": ["ibeam", "beam", "text", "caret"],
     "NWPen": ["nwpen", "pen", "handwriting", "draw"],
-    "No": ["no", "unavailable", "forbidden", "stop"],
-    "SizeNS": ["sizens", "ns", "vertical", "resize1"],
-    "SizeWE": ["sizewe", "we", "horizontal", "resize2"],
+    "No": ["no", "unavailable", "forbidden", "stop", "unava"],
+    "SizeNS": ["sizens", "ns", "sn", "vertical", "resize1", "vert"],
+    "SizeWE": ["sizewe", "we", "ew", "horizontal", "resize2", "horz"],
     "SizeNWSE": ["sizenwse", "nwse", "diag1", "diagonal resize 1", "diagonal1", "resize3"],
     "SizeNESW": ["sizenesw", "nesw", "diag2", "diagonal resize 2", "diagonal2", "resize4"],
     "SizeAll": ["sizeall", "move"],
-    "UpArrow": ["uparrow", "up", "alternate"],
+    "UpArrow": ["uparrow", "up", "alternate", "alt", "altsel", "altselect"],
     "Hand": ["hand", "link", "finger"],
+    "Person": ["person", "per"],
+    "Location": ["location", "pin", "loc"]
 }
 
 SPI_SETCURSORS = 0x0057
