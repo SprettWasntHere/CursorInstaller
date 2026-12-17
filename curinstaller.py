@@ -35,6 +35,7 @@ SLOT_NAMES = [
     "SizeNWSE", "SizeNESW", "SizeAll", "UpArrow", "Hand", "Person", "Location"
 ]
 
+# Can people please name their fucking cursors normally I beg
 SLOT_ALIASES = {
     "Arrow": ["arrow", "normal", "default", "pointer", "select"],
     "Help": ["help", "question"],
